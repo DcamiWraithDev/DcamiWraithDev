@@ -1,8 +1,8 @@
-# 👋 Hi, ik ben Daniel
+# 👋 Hallo, ik ben Daniël
 
-🎓 **Student & Softwareontwikkelaar** | 💻 **C#, Python & SQL Enthusiast** | 🚀 **App & Functional Software Lover**
+🎓 **Student & Softwareontwikkelaar** | 💻 **C#, Python & SQL Enthusiast**
 
-Ik houd ervan om zowel leuke applicaties als functionele software te bouwen. Van kleine tools tot grotere projecten, ik leer het liefst door zelf dingen te maken en te experimenteren met nieuwe technologieën.
+Ik houd ervan om zowel leuke applicaties als functionele software te bouwen. Van kleine tools tot grotere projecten, ik leer het liefst door zelf dingen te maken en door te leren van trial en error.
 
 ---
 
@@ -11,8 +11,7 @@ Ik houd ervan om zowel leuke applicaties als functionele software te bouwen. Van
 **Languages:** C#, Python, SQL, HTML, CSS, JavaScript  
 **Frontend (basis):** HTML, CSS, JavaScript  
 **Backend / Apps:** C#, Python, SQL  
-**Tools:** Git, VS Code, Visual Studio  
-**Concepts:** OOP, Functionele software, REST API’s  
+**Tools:** Git, VS Code, Visual Studio, Youtube 
 
 ---
 
@@ -20,7 +19,7 @@ Ik houd ervan om zowel leuke applicaties als functionele software te bouwen. Van
 
 - **[Portfolio Website](https://dcamiwraithdev.github.io/index.html)** hier kan je al mijn projecten zien en meer over mij lezen. 
 
-*Meer projecten vind je op mijn profiel [DcamiWraithDev](https://github.com/DcamiWraithDev))*
+*Meer projecten vind je op mijn profiel [DcamiWraithDev](https://github.com/DcamiWraithDev)*
 
 ---
 
@@ -38,7 +37,3 @@ Ik houd ervan om zowel leuke applicaties als functionele software te bouwen. Van
 - Java
 - Lua
 - (Meer is natuurlijk altijd mogelijk.)
-
----
-
-![Daniel's GitHub stats](https://github-readme-stats.vercel.app/api?username=jouwgebruikersnaam&show_icons=true&theme=radical)
