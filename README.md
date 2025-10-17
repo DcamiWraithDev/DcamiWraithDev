@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, ik ben Daniel
 
-<!--
-**DcamiWraithDev/DcamiWraithDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Student & Softwareontwikkelaar** | 💻 **C#, Python & SQL Enthusiast** | 🚀 **App & Functional Software Lover**
 
-Here are some ideas to get you started:
+Ik houd ervan om zowel leuke applicaties als functionele software te bouwen. Van kleine tools tot grotere projecten, ik leer het liefst door zelf dingen te maken en te experimenteren met nieuwe technologieën.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+**Languages:** C#, Python, SQL, HTML, CSS, JavaScript  
+**Frontend (basis):** HTML, CSS, JavaScript  
+**Backend / Apps:** C#, Python, SQL  
+**Tools:** Git, VS Code, Visual Studio  
+**Concepts:** OOP, Functionele software, REST API’s  
+
+---
+
+## 🚀 Portfolio Website:
+
+- **[Portfolio Website](https://dcamiwraithdev.github.io/index.html)** hier kan je al mijn projecten zien en meer over mij lezen. 
+
+*Meer projecten vind je op mijn profiel [DcamiWraithDev](https://github.com/DcamiWraithDev))*
+
+---
+
+## 🌱 Op dit moment ben ik aan het leren:
+
+- C#
+- SQL
+- Database design
+
+## Wat ik nog meer zou willen leren:
+
+- C++
+- JavaScript (beter worden)
+- CSS (beter worden)
+- Java
+- Lua
+- (Meer is natuurlijk altijd mogelijk.)
+
+---
+
+![Daniel's GitHub stats](https://github-readme-stats.vercel.app/api?username=jouwgebruikersnaam&show_icons=true&theme=radical)
